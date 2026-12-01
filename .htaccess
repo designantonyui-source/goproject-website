@@ -12,6 +12,9 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteRule \.(md|yml|yaml)$ - [G,NC,L]
 RewriteRule ^vercel\.json$ - [G,NC,L]
 
+# 1c. Legacy URL redirects (301 Permanent)
+RewriteRule ^blog-architekta(\.php)?/?$ /uslugi [R=301,NC,L]
+
 # 2. Redirect /index.html and /index to /
 RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /index\.html [NC]
 RewriteRule ^index\.html$ / [R=301,L]

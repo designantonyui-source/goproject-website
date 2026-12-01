@@ -126,7 +126,10 @@
       const link = event.target.closest && event.target.closest('a[href]');
       if (!link) return;
       const href = link.getAttribute('href');
-      const type = /^tel:/i.test(href) ? 'phone' : /^mailto:/i.test(href) ? 'email' : null;
+      const type = /^tel:/i.test(href) ? 'phone'
+        : /^mailto:/i.test(href) ? 'email'
+        : /^https?:\/\/(www\.)?facebook\.com\/goproject\.pracownia/i.test(href) ? 'facebook'
+        : null;
       if (type) window.gtag('event', 'contact_click', { contact_type: type });
     });
     document.addEventListener('website:lead-sent', () => {
