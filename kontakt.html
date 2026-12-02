@@ -186,7 +186,7 @@
                   03 / Odbiory mieszkań i ekspertyzy
                 </a>
                 <a href="/uslugi-formalnosci-i-energetyka" class="block hover:text-accent hover:pl-1.5 transition-all py-1.5">
-                  04 / Formalności WZ & Świadectwa
+                  04 / Formalności WZ i świadectwa
                 </a>
               </div>
             </div>
@@ -227,9 +227,9 @@
           </button>
           <div id="mobile-oferta-submenu" class="pl-4 pt-3 space-y-2 text-sm sm:text-base border-l-2 border-accent/60 ml-1 mt-2">
             <a href="/uslugi-projekty-i-adaptacje" class="block py-2.5 text-zinc-200 font-medium hover:text-accent transition-colors">01 / Projekty i adaptacje</a>
-            <a href="/uslugi-nadzor-i-kierownik-budowy" class="block py-2.5 text-zinc-200 font-medium hover:text-accent transition-colors">02 / Kierownik budowy & nadzór</a>
-            <a href="/uslugi-odbiory-i-ekspertyzy" class="block py-2.5 text-zinc-200 font-medium hover:text-accent transition-colors">03 / Odbiory mieszkań & ekspertyzy</a>
-            <a href="/uslugi-formalnosci-i-energetyka" class="block py-2.5 text-zinc-200 font-medium hover:text-accent transition-colors">04 / Formalności WZ & energia</a>
+            <a href="/uslugi-nadzor-i-kierownik-budowy" class="block py-2.5 text-zinc-200 font-medium hover:text-accent transition-colors">02 / Kierownik budowy i nadzór</a>
+            <a href="/uslugi-odbiory-i-ekspertyzy" class="block py-2.5 text-zinc-200 font-medium hover:text-accent transition-colors">03 / Odbiory mieszkań i ekspertyzy</a>
+            <a href="/uslugi-formalnosci-i-energetyka" class="block py-2.5 text-zinc-200 font-medium hover:text-accent transition-colors">04 / Formalności WZ i świadectwa</a>
           </div>
         </div>
 
@@ -237,15 +237,15 @@
         <div class="space-y-1 font-mono text-base font-medium uppercase tracking-wider">
           <a href="/o-nas" class="py-3 border-b border-zinc-800/80 text-zinc-200 hover:text-accent transition-colors flex items-center justify-between">
             <span>O pracowni</span>
-            <span class="ms-icon ms-icon--small text-zinc-500" aria-hidden="true">north_east</span>
+            <span class="ms-icon ms-icon--small text-zinc-500" aria-hidden="true">arrow_forward</span>
           </a>
           <a href="/projekty" class="py-3 border-b border-zinc-800/80 text-zinc-200 hover:text-accent transition-colors flex items-center justify-between">
             <span>Portfolio</span>
-            <span class="ms-icon ms-icon--small text-zinc-500" aria-hidden="true">north_east</span>
+            <span class="ms-icon ms-icon--small text-zinc-500" aria-hidden="true">arrow_forward</span>
           </a>
           <a href="/kontakt" class="py-3 border-b border-zinc-800/80 text-zinc-200 hover:text-accent transition-colors flex items-center justify-between">
             <span>Kontakt</span>
-            <span class="ms-icon ms-icon--small text-zinc-500" aria-hidden="true">north_east</span>
+            <span class="ms-icon ms-icon--small text-zinc-500" aria-hidden="true">arrow_forward</span>
           </a>
         </div>
 
@@ -318,7 +318,7 @@
               <div>
                 <div class="text-[10px] text-gray-500 uppercase font-bold tracking-wider">Adres E-mail</div>
                 <div class="font-bold text-black text-sm md:text-base mt-0.5">biuro@goproject.com.pl</div>
-                <div class="text-[10px] text-gray-500 mt-0.5 font-sans">Wycena dokumentacji w 24h</div>
+                <div class="text-[10px] text-gray-500 mt-0.5 font-sans">Wycena dokumentacji w 24 h robocze</div>
               </div>
             </a>
 
@@ -370,7 +370,7 @@
             </div>
             <div class="hidden sm:flex items-center gap-2 font-mono text-[10px] text-gray-300 bg-zinc-900 border border-zinc-800 px-3 py-1.5">
               <span class="ms-icon ms-icon--small text-accent" aria-hidden="true">schedule</span>
-              <span>Wycena w 24h</span>
+              <span>Wycena w 24 h robocze</span>
             </div>
           </div>
 
@@ -427,33 +427,34 @@
                 id="select-dropdown" 
                 class="hidden absolute left-0 top-full mt-1.5 w-full bg-[#141414] border border-zinc-700 shadow-2xl z-50 overflow-hidden font-sans text-xs divide-y divide-zinc-800/90"
                 role="listbox"
+                aria-label="Rodzaj usługi"
               >
-                <div class="option-item p-3.5 hover:bg-zinc-800/90 cursor-pointer flex items-center justify-between transition-colors group bg-zinc-800/40" data-value="projekt-indywidualny" data-label="Projekt indywidualny lub adaptacja">
+                <div class="option-item p-3.5 hover:bg-zinc-800/90 focus:bg-zinc-800/90 focus:outline-none cursor-pointer flex items-center justify-between transition-colors group bg-zinc-800/40" role="option" tabindex="0" aria-selected="true" data-value="projekt-indywidualny" data-label="Projekt indywidualny lub adaptacja">
                   <span class="font-bold text-white group-hover:text-accent transition-colors">Projekt indywidualny lub adaptacja</span>
                   <span class="ms-icon ms-icon--small check-icon  text-accent shrink-0" aria-hidden="true">check</span>
                 </div>
 
-                <div class="option-item p-3.5 hover:bg-zinc-800/90 cursor-pointer flex items-center justify-between transition-colors group" data-value="kierownik-budowy" data-label="Kierownik budowy i nadzór">
+                <div class="option-item p-3.5 hover:bg-zinc-800/90 focus:bg-zinc-800/90 focus:outline-none cursor-pointer flex items-center justify-between transition-colors group" role="option" tabindex="0" aria-selected="false" data-value="kierownik-budowy" data-label="Kierownik budowy i nadzór">
                   <span class="font-bold text-white group-hover:text-accent transition-colors">Kierownik budowy i nadzór</span>
                   <span class="ms-icon ms-icon--small check-icon  text-accent shrink-0 hidden" aria-hidden="true">check</span>
                 </div>
 
-                <div class="option-item p-3.5 hover:bg-zinc-800/90 cursor-pointer flex items-center justify-between transition-colors group" data-value="projekt-osiedla" data-label="Projekt osiedla lub wielorodzinny">
+                <div class="option-item p-3.5 hover:bg-zinc-800/90 focus:bg-zinc-800/90 focus:outline-none cursor-pointer flex items-center justify-between transition-colors group" role="option" tabindex="0" aria-selected="false" data-value="projekt-osiedla" data-label="Projekt osiedla lub wielorodzinny">
                   <span class="font-bold text-white group-hover:text-accent transition-colors">Projekt osiedla lub wielorodzinny</span>
                   <span class="ms-icon ms-icon--small check-icon  text-accent shrink-0 hidden" aria-hidden="true">check</span>
                 </div>
 
-                <div class="option-item p-3.5 hover:bg-zinc-800/90 cursor-pointer flex items-center justify-between transition-colors group" data-value="odbiory-mieszkan" data-label="Odbiór mieszkania z termowizją">
-                  <span class="font-bold text-white group-hover:text-accent transition-colors">Odbiór mieszkania z termowizją</span>
+                <div class="option-item p-3.5 hover:bg-zinc-800/90 focus:bg-zinc-800/90 focus:outline-none cursor-pointer flex items-center justify-between transition-colors group" role="option" tabindex="0" aria-selected="false" data-value="odbiory-mieszkan" data-label="Odbiór mieszkania lub ekspertyza">
+                  <span class="font-bold text-white group-hover:text-accent transition-colors">Odbiór mieszkania lub ekspertyza</span>
                   <span class="ms-icon ms-icon--small check-icon  text-accent shrink-0 hidden" aria-hidden="true">check</span>
                 </div>
 
-                <div class="option-item p-3.5 hover:bg-zinc-800/90 cursor-pointer flex items-center justify-between transition-colors group" data-value="formalnosci-wz" data-label="Warunki Zabudowy (WZ) & świadectwo">
-                  <span class="font-bold text-white group-hover:text-accent transition-colors">Warunki Zabudowy (WZ) & świadectwo</span>
+                <div class="option-item p-3.5 hover:bg-zinc-800/90 focus:bg-zinc-800/90 focus:outline-none cursor-pointer flex items-center justify-between transition-colors group" role="option" tabindex="0" aria-selected="false" data-value="formalnosci-wz" data-label="Warunki Zabudowy (WZ) i świadectwo">
+                  <span class="font-bold text-white group-hover:text-accent transition-colors">Warunki Zabudowy (WZ) i świadectwo</span>
                   <span class="ms-icon ms-icon--small check-icon  text-accent shrink-0 hidden" aria-hidden="true">check</span>
                 </div>
 
-                <div class="option-item p-3.5 hover:bg-zinc-800/90 cursor-pointer flex items-center justify-between transition-colors group" data-value="inne-pytanie" data-label="Inny temat / Zadaj pytanie">
+                <div class="option-item p-3.5 hover:bg-zinc-800/90 focus:bg-zinc-800/90 focus:outline-none cursor-pointer flex items-center justify-between transition-colors group" role="option" tabindex="0" aria-selected="false" data-value="inne-pytanie" data-label="Inny temat / Zadaj pytanie">
                   <span class="font-bold text-white group-hover:text-accent transition-colors">Inny temat / Zadaj pytanie</span>
                   <span class="ms-icon ms-icon--small check-icon  text-accent shrink-0 hidden" aria-hidden="true">check</span>
                 </div>
@@ -462,13 +463,13 @@
 
             <!-- Message Area -->
             <div>
-              <label for="cf-message" class="block font-mono text-xs text-gray-400 uppercase mb-1.5">Wiadomość / Opis działki i oczekiwań *</label>
-              <textarea id="cf-message" name="wiadomosc" rows="4" required class="w-full bg-zinc-900 border border-zinc-800 p-3.5 text-sm text-white focus:border-accent focus:outline-none transition-colors" placeholder="Opisz krótko status działki (posiadane MPZP lub WZ), metraż budynku lub pytania o nadzór budowlany..."></textarea>
+              <label for="cf-message" class="block font-mono text-xs text-gray-400 uppercase mb-1.5">Wiadomość / Krótki opis (opcjonalnie)</label>
+              <textarea id="cf-message" name="wiadomosc" rows="4" class="w-full bg-zinc-900 border border-zinc-800 p-3.5 text-sm text-white focus:border-accent focus:outline-none transition-colors" placeholder="Podaj numer działki lub miejscowość, status MPZP/WZ, orientacyjny metraż lub link do projektu gotowego. Możesz też zostawić puste — oddzwonię."></textarea>
             </div>
 
             <!-- Submit button -->
             <button type="submit" id="contact-submit-btn" class="h-[50px] py-3.5 px-6 w-full bg-accent text-white font-mono text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-2 hover:bg-accent-hover transition-all duration-200 shadow-lg mt-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed" style="min-height: 50px;">
-              <span id="contact-btn-label">Wyślij zapytanie — odbierz wycenę w 24h</span>
+              <span id="contact-btn-label">Wyślij zapytanie — odpowiedź w 24 h robocze</span>
               <span class="ms-icon ms-icon--small" aria-hidden="true">send</span>
             </button>
 
@@ -484,9 +485,7 @@
             </p>
           </form>
 
-          <div id="contact-status" class="hidden mt-4 p-4 bg-emerald-950/80 border border-emerald-500/60 text-emerald-300 text-xs font-mono text-center leading-relaxed">
-            Dziękujemy! Twój program pocztowy został otwarty z przygotowaną wiadomością — kliknij „Wyślij", aby wysłać zgłoszenie do pracowni.
-          </div>
+          <div id="contact-status" role="status" aria-live="polite" class="hidden mt-4 p-4 bg-emerald-950/80 border border-emerald-500/60 text-emerald-300 text-xs font-mono text-center leading-relaxed"></div>
         </div>
 
       </div>
@@ -496,9 +495,9 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 font-mono text-xs">
           <div class="p-6 bg-studio-surface border border-gray-200">
             <span class="text-accent font-bold block mb-1">01 // SZYBKA ODPOWIEDŹ</span>
-            <div class="font-bold text-black text-sm mb-1">Konsultacja w 24h</div>
+            <div class="font-bold text-black text-sm mb-1">Konsultacja w 24 h robocze</div>
             <p class="font-sans text-gray-600 text-xs leading-relaxed">
-              Analizujemy dokumenty działki (wypis z MPZP lub WZ) i przedstawiamy wstępną wycenę oraz harmonogram.
+              Analizuję dokumenty działki (wypis z MPZP lub WZ) i przedstawiam wstępną wycenę oraz harmonogram.
             </p>
           </div>
 
@@ -506,7 +505,7 @@
             <span class="text-accent font-bold block mb-1">02 // WIZJA LOKALNA</span>
             <div class="font-bold text-black text-sm mb-1">Spotkanie na działce</div>
             <p class="font-sans text-gray-600 text-xs leading-relaxed">
-              Dojeżdżamy na teren inwestycji w Chojnicach i w promieniu 100 km, aby ocenić ukształtowanie i zjazdy.
+              Dojeżdżam na teren inwestycji w Chojnicach i w promieniu 100 km, aby ocenić ukształtowanie i zjazdy.
             </p>
           </div>
 
@@ -544,9 +543,9 @@
           <div class="text-white font-bold uppercase tracking-wider mb-4">// Obszary Usług</div>
           <ul class="space-y-2 font-sans text-xs text-gray-400">
             <li><a href="/uslugi-projekty-i-adaptacje" class="hover:text-accent transition-colors">01 / Projekty i adaptacje</a></li>
-            <li><a href="/uslugi-nadzor-i-kierownik-budowy" class="hover:text-accent transition-colors">02 / Kierownik budowy & nadzór</a></li>
-            <li><a href="/uslugi-odbiory-i-ekspertyzy" class="hover:text-accent transition-colors">03 / Odbiory mieszkań i domów</a></li>
-            <li><a href="/uslugi-formalnosci-i-energetyka" class="hover:text-accent transition-colors">04 / Warunki Zabudowy & Świadectwa</a></li>
+            <li><a href="/uslugi-nadzor-i-kierownik-budowy" class="hover:text-accent transition-colors">02 / Kierownik budowy i nadzór</a></li>
+            <li><a href="/uslugi-odbiory-i-ekspertyzy" class="hover:text-accent transition-colors">03 / Odbiory mieszkań i ekspertyzy</a></li>
+            <li><a href="/uslugi-formalnosci-i-energetyka" class="hover:text-accent transition-colors">04 / Formalności WZ i świadectwa</a></li>
           </ul>
         </div>
 
@@ -671,69 +670,122 @@
         });
       }
 
-      // Custom Dropdown Selector Logic
+      // Custom Dropdown Selector Logic (with contextual placeholders, keyboard support & ?service= pre-selection)
       const selectWrapper = document.getElementById('custom-select-wrapper');
       const selectTrigger = document.getElementById('select-trigger');
       const selectDropdown = document.getElementById('select-dropdown');
       const selectLabel = document.getElementById('selected-service-label');
       const selectInput = document.getElementById('selected-service-input');
       const selectChevron = document.getElementById('select-chevron');
-      const options = document.querySelectorAll('.option-item');
+      const options = Array.from(document.querySelectorAll('.option-item'));
+      const messageField = document.getElementById('cf-message');
+
+      const servicePlaceholders = {
+        'projekt-indywidualny': 'Podaj numer działki lub miejscowość, status MPZP/WZ, orientacyjny metraż lub link do projektu gotowego. Możesz też zostawić puste — oddzwonię.',
+        'kierownik-budowy': 'Podaj miejscowość, rodzaj budynku oraz etap prac (przed startem, w trakcie budowy lub zmiana kierownika). Możesz też zostawić puste — oddzwonię.',
+        'projekt-osiedla': 'Podaj lokalizację działki, planowany typ zabudowy (szeregowa, dwulokalowa, wielorodzinna) oraz orientacyjną skalę inwestycji.',
+        'odbiory-mieszkan': 'Podaj miejscowość, powierzchnię (m²) i planowany termin odbioru lub opis problemu przy ekspertyzie. Napisz, jeśli rozważasz badanie termowizyjne.',
+        'formalnosci-wz': 'Podaj numer działki, obręb i gminę (dla WZ) albo rodzaj, metraż i cel dokumentu (dla świadectwa lub audytu energetycznego).',
+        'inne-pytanie': 'Opisz krótko, w czym mogę pomóc, lub zostaw pole puste — oddzwonię.'
+      };
+
+      function closeDropdown() {
+        if (!selectDropdown || !selectTrigger) return;
+        selectDropdown.classList.add('hidden');
+        selectTrigger.setAttribute('aria-expanded', 'false');
+        if (selectChevron) selectChevron.style.transform = 'rotate(0deg)';
+      }
+
+      function applyServiceOption(option, shouldClose = true) {
+        if (!option) return;
+        const value = option.getAttribute('data-value');
+        const label = option.getAttribute('data-label');
+
+        if (selectInput) selectInput.value = value;
+        if (selectLabel) selectLabel.textContent = label;
+        if (messageField && servicePlaceholders[value]) {
+          messageField.placeholder = servicePlaceholders[value];
+        }
+
+        options.forEach(opt => {
+          opt.classList.remove('bg-zinc-800/40');
+          opt.setAttribute('aria-selected', 'false');
+          const check = opt.querySelector('.check-icon');
+          if (check) check.classList.add('hidden');
+        });
+
+        option.classList.add('bg-zinc-800/40');
+        option.setAttribute('aria-selected', 'true');
+        const activeCheck = option.querySelector('.check-icon');
+        if (activeCheck) activeCheck.classList.remove('hidden');
+
+        if (shouldClose) closeDropdown();
+      }
 
       if (selectTrigger && selectDropdown) {
         selectTrigger.addEventListener('click', (e) => {
           e.stopPropagation();
           const isExpanded = selectTrigger.getAttribute('aria-expanded') === 'true';
-          selectTrigger.setAttribute('aria-expanded', !isExpanded);
+          selectTrigger.setAttribute('aria-expanded', String(!isExpanded));
           selectDropdown.classList.toggle('hidden');
           if (selectChevron) {
             selectChevron.style.transform = isExpanded ? 'rotate(0deg)' : 'rotate(180deg)';
           }
         });
 
-        // Option selection
-        options.forEach(option => {
+        selectTrigger.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowDown' || e.key === 'Enter' || e.key === ' ') {
+            if (selectDropdown.classList.contains('hidden')) {
+              e.preventDefault();
+              selectTrigger.click();
+              const selected = options.find(opt => opt.getAttribute('aria-selected') === 'true') || options[0];
+              if (selected) selected.focus();
+            }
+          }
+        });
+
+        // Option selection (click & keyboard)
+        options.forEach((option, index) => {
           option.addEventListener('click', (e) => {
             e.stopPropagation();
-            const value = option.getAttribute('data-value');
-            const label = option.getAttribute('data-label');
+            applyServiceOption(option, true);
+          });
 
-            if (selectInput) selectInput.value = value;
-            if (selectLabel) selectLabel.textContent = label;
-
-            // Highlight selected option
-            options.forEach(opt => {
-              opt.classList.remove('bg-zinc-800/40');
-              const check = opt.querySelector('.check-icon');
-              if (check) check.classList.add('hidden');
-            });
-
-            option.classList.add('bg-zinc-800/40');
-            const activeCheck = option.querySelector('.check-icon');
-            if (activeCheck) activeCheck.classList.remove('hidden');
-
-            // Close menu
-            selectDropdown.classList.add('hidden');
-            selectTrigger.setAttribute('aria-expanded', 'false');
-            if (selectChevron) selectChevron.style.transform = 'rotate(0deg)';
+          option.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              applyServiceOption(option, true);
+              selectTrigger.focus();
+            } else if (e.key === 'ArrowDown') {
+              e.preventDefault();
+              options[(index + 1) % options.length].focus();
+            } else if (e.key === 'ArrowUp') {
+              e.preventDefault();
+              options[(index - 1 + options.length) % options.length].focus();
+            }
           });
         });
+
+        // Pre-select service from URL query param (?service=... or ?usluga=...)
+        const params = new URLSearchParams(window.location.search);
+        const requestedService = params.get('service') || params.get('usluga');
+        if (requestedService) {
+          const matchedOption = options.find(opt => opt.getAttribute('data-value') === requestedService);
+          if (matchedOption) applyServiceOption(matchedOption, false);
+        }
 
         // Close when clicking outside
         document.addEventListener('click', (e) => {
           if (selectWrapper && !selectWrapper.contains(e.target)) {
-            selectDropdown.classList.add('hidden');
-            selectTrigger.setAttribute('aria-expanded', 'false');
-            if (selectChevron) selectChevron.style.transform = 'rotate(0deg)';
+            closeDropdown();
           }
         });
 
         // Close on Escape key
         document.addEventListener('keydown', (e) => {
           if (e.key === 'Escape' && !selectDropdown.classList.contains('hidden')) {
-            selectDropdown.classList.add('hidden');
-            selectTrigger.setAttribute('aria-expanded', 'false');
-            if (selectChevron) selectChevron.style.transform = 'rotate(0deg)';
+            closeDropdown();
+            selectTrigger.focus();
           }
         });
       }
@@ -752,7 +804,7 @@
             return;
           }
 
-          const originalText = btnLabel ? btnLabel.textContent : 'Wyślij zapytanie — odbierz wycenę w 24h';
+          const originalText = btnLabel ? btnLabel.textContent : 'Wyślij zapytanie — odpowiedź w 24 h robocze';
           if (submitBtn) {
             submitBtn.disabled = true;
             if (btnLabel) btnLabel.textContent = 'Wysyłanie zapytania...';
@@ -785,21 +837,18 @@
               document.dispatchEvent(new Event('website:lead-sent'));
               if (status) {
                 status.className = 'mt-4 p-4 bg-emerald-950/80 border border-emerald-500/60 text-emerald-300 text-xs font-mono text-center leading-relaxed';
-                status.innerHTML = '✓ Dziękujemy! Twoja wiadomość została pomyślnie wysłana do pracowni. Odpowiemy w ciągu 24 godzin.';
+                status.textContent = '✓ Dziękuję! Twoja wiadomość została wysłana do pracowni. Odezwę się w ciągu 24 h roboczych.';
                 status.classList.remove('hidden');
               }
               form.reset();
-              // Reset custom dropdown label
-              if (serviceEl) serviceEl.textContent = 'Projekt indywidualny lub adaptacja';
-              const selectedServiceInput = document.getElementById('selected-service-input');
-              if (selectedServiceInput) selectedServiceInput.value = 'projekt-indywidualny';
+              if (options.length) applyServiceOption(options[0], false);
             } else {
               throw new Error(result.error || 'Nie udało się wysłać wiadomości.');
             }
           } catch (err) {
             if (status) {
               status.className = 'mt-4 p-4 bg-rose-950/80 border border-rose-500/60 text-rose-300 text-xs font-mono text-center leading-relaxed';
-              status.innerHTML = '⚠ ' + (err.message || 'Wystąpił problem z wysyłaniem. Skontaktuj się bezpośrednio: +48 884 757 815 lub biuro@goproject.com.pl');
+              status.textContent = '⚠ ' + (err.message || 'Wystąpił problem z wysyłaniem. Skontaktuj się bezpośrednio: +48 884 757 815 lub biuro@goproject.com.pl');
               status.classList.remove('hidden');
             }
           } finally {

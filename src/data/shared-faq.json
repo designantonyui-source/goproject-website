@@ -9,7 +9,7 @@
     "items": [
       {
         "question": "Ile kosztuje projekt budowlany domu jednorodzinnego?",
-        "answer": "Koszt zależy od wielkości domu, stopnia skomplikowania konstrukcji i uwarunkowań terenu. Po bezpłatnej\n            konsultacji przygotowuję wycenę w ciągu 24 h."
+        "answer": "Koszt zależy od wielkości domu, stopnia skomplikowania konstrukcji i uwarunkowań terenu. Po bezpłatnej\n            konsultacji przygotowuję wycenę w ciągu 24 h roboczych."
       },
       {
         "question": "Czy projekt gotowy trzeba adaptować do działki?",
@@ -43,7 +43,7 @@
       },
       {
         "question": "Jakie dokumenty przydadzą się przy adaptacji?",
-        "answer": "Prześlij link lub nazwę projektu gotowego, dane działki oraz posiadane dokumenty dotyczące <span class=\"term-tip\"><button type=\"button\" class=\"term-tip-trigger\" aria-describedby=\"term-tooltip-19\" aria-expanded=\"false\">MPZP</button><span class=\"term-tip-bubble\" role=\"tooltip\" id=\"term-tooltip-19\"><strong>Miejscowy plan zagospodarowania przestrzennego</strong><span>Dokument gminy określający, co i na jakich zasadach można zbudować na danym terenie.</span></span></span> albo <span class=\"term-tip\"><button type=\"button\" class=\"term-tip-trigger\" aria-describedby=\"term-tooltip-20\" aria-expanded=\"false\">WZ</button><span class=\"term-tip-bubble\" role=\"tooltip\" id=\"term-tooltip-20\"><strong>Decyzja o warunkach zabudowy</strong><span>Określa warunki dla planowanej inwestycji, gdy teren nie jest objęty MPZP.</span></span></span>. Po ich przejrzeniu wskażemy, co jeszcze będzie potrzebne."
+        "answer": "Prześlij link lub nazwę projektu gotowego, dane działki oraz posiadane dokumenty dotyczące <span class=\"term-tip\"><button type=\"button\" class=\"term-tip-trigger\" aria-describedby=\"term-tooltip-19\" aria-expanded=\"false\">MPZP</button><span class=\"term-tip-bubble\" role=\"tooltip\" id=\"term-tooltip-19\"><strong>Miejscowy plan zagospodarowania przestrzennego</strong><span>Dokument gminy określający, co i na jakich zasadach można zbudować na danym terenie.</span></span></span> albo <span class=\"term-tip\"><button type=\"button\" class=\"term-tip-trigger\" aria-describedby=\"term-tooltip-20\" aria-expanded=\"false\">WZ</button><span class=\"term-tip-bubble\" role=\"tooltip\" id=\"term-tooltip-20\"><strong>Decyzja o warunkach zabudowy</strong><span>Określa warunki dla planowanej inwestycji, gdy teren nie jest objęty MPZP.</span></span></span>. Po ich przejrzeniu wskażę, co jeszcze będzie potrzebne."
       },
       {
         "question": "Czy projekt gotowy pasuje do każdej działki?",
@@ -51,7 +51,7 @@
       },
       {
         "question": "Od czego zależy cena projektu lub adaptacji?",
-        "answer": "Od zakresu dokumentacji, złożoności budynku, warunków działki oraz potrzebnych zmian. Wycenę przygotowujemy po poznaniu założeń i dostępnych dokumentów."
+        "answer": "Od zakresu dokumentacji, złożoności budynku, warunków działki oraz potrzebnych zmian. Wycenę przygotowuję po poznaniu założeń i dostępnych dokumentów."
       }
     ]
   },
@@ -65,7 +65,7 @@
     "items": [
       {
         "question": "Ile kosztuje kierownik budowy lub nadzór inwestorski?",
-        "answer": "Wycenę przygotowujemy dla konkretnej inwestycji. Uwzględniamy rodzaj i wielkość budynku, lokalizację, etap robót, zakres usługi oraz planowane wizyty. Podaj miejscowość i termin, abyśmy mogli sprawdzić dostępność i omówić warunki."
+        "answer": "Wycenę przygotowuję dla konkretnej inwestycji. Uwzględniam rodzaj i wielkość budynku, lokalizację, etap robót, zakres usługi oraz planowane wizyty. Podaj miejscowość i termin, abym mógł sprawdzić dostępność i omówić warunki."
       },
       {
         "question": "Czy kierownik budowy może być też inspektorem nadzoru?",
@@ -73,15 +73,15 @@
       },
       {
         "question": "Jak często inżynier przyjeżdża na budowę?",
-        "answer": "Terminy i zasady wizyt ustalamy według harmonogramu robót oraz objętej funkcji. Szczególnie ważne są kontrole przed betonowaniem i zakryciem elementów. Nie zakładamy stałej obecności inżyniera ani tej samej liczby wizyt dla wszystkich budów."
+        "answer": "Terminy i zasady wizyt ustalamy według harmonogramu robót oraz objętej funkcji. Szczególnie ważne są kontrole przed betonowaniem i zakryciem elementów. Nie zakładam stałej obecności inżyniera ani tej samej liczby wizyt dla wszystkich budów."
       },
       {
-        "question": "Czy możecie pomóc, gdy budowa już trwa?",
-        "answer": "Skontaktuj się z nami i opisz etap prac, istniejącą dokumentację oraz powód zgłoszenia. Po zapoznaniu się z sytuacją ustalimy możliwość współpracy. Przy zmianie kierownika trzeba także uporządkować formalne przejęcie obowiązków."
+        "question": "Czy mogę liczyć na pomoc, gdy budowa już trwa?",
+        "answer": "Skontaktuj się ze mną i opisz etap prac, istniejącą dokumentację oraz powód zgłoszenia. Po zapoznaniu się z sytuacją ustalimy możliwość współpracy. Przy zmianie kierownika trzeba także uporządkować formalne przejęcie obowiązków."
       },
       {
-        "question": "Czy obsługujecie Gdańsk i inne miejscowości na Pomorzu?",
-        "answer": "Tak, obszar usług obejmuje Chojnice, Gdańsk i województwo pomorskie. Możliwość dojazdu oraz terminy wizyt potwierdzamy dla konkretnej lokalizacji i harmonogramu budowy."
+        "question": "Czy obsługujesz Gdańsk i inne miejscowości na Pomorzu?",
+        "answer": "Tak, obszar usług obejmuje Chojnice, Gdańsk i województwo pomorskie. Możliwość dojazdu oraz terminy wizyt potwierdzam dla konkretnej lokalizacji i harmonogramu budowy."
       },
       {
         "question": "Czy odbiór mieszkania od dewelopera to ta sama usługa?",
@@ -99,7 +99,7 @@
     "items": [
       {
         "question": "Ile kosztuje odbiór mieszkania lub domu?",
-        "answer": "Podaj miejscowość, powierzchnię nieruchomości i zakres pomocy. Na tej podstawie omówimy cenę oraz termin. Badanie termowizyjne, ekspertyzę i ponowną wizytę wyceniamy odpowiednio do potrzeb — nie zakładamy, że są częścią każdego odbioru."
+        "answer": "Podaj miejscowość, powierzchnię nieruchomości i zakres pomocy. Na tej podstawie omówimy cenę oraz termin. Badanie termowizyjne, ekspertyzę i ponowną wizytę wyceniam odpowiednio do potrzeb — nie zakładam, że są częścią każdego odbioru."
       },
       {
         "question": "Ile czasu zajmuje kontrola?",
@@ -111,15 +111,15 @@
       },
       {
         "question": "Czy odbiór wykryje wszystkie wady budynku?",
-        "answer": "Kontrola dotyczy uzgodnionego zakresu i dostępnych elementów. Nie daje gwarancji wykrycia wad ukrytych w konstrukcji lub pod wykończeniem. Jeśli zauważymy problem wymagający dodatkowych badań, omówimy dalszą diagnostykę."
+        "answer": "Kontrola dotyczy uzgodnionego zakresu i dostępnych elementów. Nie daje gwarancji wykrycia wad ukrytych w konstrukcji lub pod wykończeniem. Jeśli zauważę problem wymagający dodatkowych badań, omówimy dalszą diagnostykę."
       },
       {
         "question": "Kiedy potrzebuję ekspertyzy zamiast odbioru?",
         "answer": "Gdy chodzi o przyczynę konkretnego problemu, np. pęknięć, odkształceń lub uszkodzeń istniejącego budynku. Opisz sytuację przy zgłoszeniu. Ustalimy, czy potrzebna jest ekspertyza, dodatkowe badania czy inny rodzaj kontroli."
       },
       {
-        "question": "Czy sprawdzacie mieszkania także w Gdańsku?",
-        "answer": "Tak, usługi obejmują Chojnice, Gdańsk i województwo pomorskie. Dostępność potwierdzamy dla wskazanej miejscowości i terminu. Jeśli potrzebujesz kontroli robót podczas trwającej budowy, zobacz <a href=\"/uslugi-nadzor-i-kierownik-budowy\" class=\"underline hover:text-accent\">kierownika budowy i nadzór inwestorski</a>."
+        "question": "Czy sprawdzasz mieszkania także w Gdańsku?",
+        "answer": "Tak, usługi obejmują Chojnice, Gdańsk i województwo pomorskie. Dostępność potwierdzam dla wskazanej miejscowości i terminu. Jeśli potrzebujesz kontroli robót podczas trwającej budowy, zobacz <a href=\"/uslugi-nadzor-i-kierownik-budowy\" class=\"underline hover:text-accent\">kierownika budowy i nadzór inwestorski</a>."
       }
     ]
   },
@@ -137,7 +137,7 @@
       },
       {
         "question": "Czym różni się świadectwo energetyczne od audytu?",
-        "answer": "Świadectwo określa charakterystykę energetyczną budynku lub lokalu. Audyt analizuje możliwości poprawy efektywności i zakres modernizacji. Dokumenty nie są zamienne; dobieramy je do celu oraz wymagań konkretnej sprawy."
+        "answer": "Świadectwo określa charakterystykę energetyczną budynku lub lokalu. Audyt analizuje możliwości poprawy efektywności i zakres modernizacji. Dokumenty nie są zamienne; dobieram je do celu oraz wymagań konkretnej sprawy."
       },
       {
         "question": "Ile kosztuje przygotowanie dokumentacji?",
@@ -145,15 +145,15 @@
       },
       {
         "question": "Jak długo trwa przygotowanie dokumentów?",
-        "answer": "Termin naszej pracy potwierdzamy po sprawdzeniu zakresu i dostępnych danych. Nie zakładamy jednego terminu 24–48 godzin dla wszystkich zleceń. Przy WZ osobno należy uwzględnić postępowanie urzędowe, uzgodnienia i ewentualne uzupełnienia."
+        "answer": "Termin wykonania potwierdzam po sprawdzeniu zakresu i dostępnych danych. Nie zakładam jednego terminu 24–48 godzin dla wszystkich zleceń. Przy WZ osobno należy uwzględnić postępowanie urzędowe, uzgodnienia i ewentualne uzupełnienia."
       },
       {
         "question": "Co jeśli nie mam projektu lub pełnych danych budynku?",
-        "answer": "Przekaż dokumenty, które posiadasz, i opisz stan nieruchomości. Wskażemy brakujące informacje oraz możliwość ich uzupełnienia. Przed potwierdzeniem zakresu ustalimy, czy potrzebne są oględziny, pomiary lub dodatkowa dokumentacja."
+        "answer": "Przekaż dokumenty, które posiadasz, i opisz stan nieruchomości. Wskażę brakujące informacje oraz możliwość ich uzupełnienia. Przed potwierdzeniem zakresu ustalimy, czy potrzebne są oględziny, pomiary lub dodatkowa dokumentacja."
       },
       {
-        "question": "Czy pomagacie przy dokumentach do programu Czyste Powietrze?",
-        "answer": "Możemy omówić zakres dokumentacji energetycznej dla planowanej modernizacji. Przed zleceniem trzeba sprawdzić aktualne zasady programu, wymagania dotyczące opracowań i osób je sporządzających. Przygotowanie dokumentu nie jest gwarancją przyznania dofinansowania."
+        "question": "Czy pomagasz przy dokumentach do programu Czyste Powietrze?",
+        "answer": "Mogę omówić zakres dokumentacji energetycznej dla planowanej modernizacji. Przed zleceniem sprawdzam aktualne zasady programu oraz wymagania dotyczące opracowań. Przygotowanie dokumentu nie jest gwarancją przyznania dofinansowania."
       }
     ]
   }

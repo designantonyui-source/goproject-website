@@ -43,9 +43,9 @@ $service  = sanitize($data['service'] ?? 'Zapytanie ogólne');
 $message  = sanitize($data['message'] ?? $data['wiadomosc'] ?? '');
 
 // 3. Validation
-if (empty($name) || empty($phone) || empty($message)) {
+if (empty($name) || empty($phone)) {
     http_response_code(400);
-    echo json_encode(['success' => false, 'error' => 'Proszę wypełnić wszystkie wymagane pola (Imię i nazwisko, Telefon, Wiadomość).']);
+    echo json_encode(['success' => false, 'error' => 'Proszę wypełnić wymagane pola (Imię i nazwisko oraz Telefon).']);
     exit;
 }
 
@@ -54,6 +54,10 @@ if (!empty($email) && !filter_var($email, FILTER_VALIDATE_EMAIL)) {
     echo json_encode(['success' => false, 'error' => 'Podany adres e-mail ma nieprawidłowy format.']);
     exit;
 }
+
+$messageDisplay = !empty($message)
+    ? nl2br($message)
+    : '<em>Klient nie wpisał dodatkowego opisu — prosi o kontakt telefoniczny.</em>';
 
 // Prevent header injection in name or email
 $name = str_replace(["\r", "\n"], '', $name);
@@ -139,7 +143,7 @@ if (!empty($service)) {
 $htmlBody .= "
     <div class='field' style='margin-bottom: 0;'>
       <div class='label'>Wiadomość / Opis Inwestycji</div>
-      <div class='message-box'>" . nl2br($message) . "</div>
+      <div class='message-box'>{$messageDisplay}</div>
     </div>
   </div>
   <div class='footer'>
@@ -167,13 +171,13 @@ $sent = @mail($to, $subject, $htmlBody, implode("\r\n", $headers));
 if ($sent) {
     echo json_encode([
         'success' => true,
-        'message' => 'Wiadomość została wysłana. Skontaktujemy się w ciągu 24h.'
+        'message' => 'Wiadomość została wysłana. Odezwę się w ciągu 24 h roboczych.'
     ]);
 } else {
     // If native mail fails, return helpful error code
     http_response_code(500);
     echo json_encode([
         'success' => false,
-        'error' => 'Serwer pocztowy nie mógł wysłać wiadomości. Prosimy o bezpośredni kontakt telefoniczny pod +48 884 757 815.'
+        'error' => 'Serwer pocztowy nie mógł wysłać wiadomości. Proszę o bezpośredni kontakt telefoniczny pod +48 884 757 815.'
     ]);
 }
